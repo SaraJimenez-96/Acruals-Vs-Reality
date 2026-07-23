@@ -2,7 +2,7 @@
 Diferencias entre las provisiones y la realidad, pequeñisima diferencia
 
 ----
-**Herramientas:** ![Power Query](https://img.shields.io/badge/Power_Querys-295F98?style=for-the-badge) + ![Excel del Manager](https://img.shields.io/badge/Excel_del_Manager-295F98?style=for-the-badge)
+**Herramientas:** ![Power Query](https://img.shields.io/badge/Power_Query-295F98?style=for-the-badge) + ![Excel del Manager](https://img.shields.io/badge/Excel_del_Manager-295F98?style=for-the-badge)
 
 **Datos:** Excel del Manager, información del ERM
 
